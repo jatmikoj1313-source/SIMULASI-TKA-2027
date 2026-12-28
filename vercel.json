@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/Klinik_TKA_Bahasa_Indonesia_Kelas_9_SMPN13_Madiun_AUDIT_FIX.html"
+    }
+  ]
+}
